@@ -6,7 +6,7 @@ I help agencies, founders, and businesses build responsive websites, custom Webf
 
 **4 years of development experience · 10+ custom Webflow websites delivered · Open to freelance projects and agency partnerships**
 
-[View my portfolio](https://lavkushmaurya.me) · [Connect on LinkedIn](https://www.linkedin.com/in/lavkushmaurya04/) · [Discuss a project](mailto:lavkushmaurya147@gmail.com)
+[View my portfolio](https://lavkushmaurya.in) · [Connect on LinkedIn](https://www.linkedin.com/in/lavkushmaurya04/) · [Discuss a project](mailto:lavkushmaurya147@gmail.com)
 
 ## How I can help
 
