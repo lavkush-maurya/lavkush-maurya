@@ -4,7 +4,7 @@
 
 I help agencies, founders, and businesses build responsive websites, custom Webflow experiences, and web applications with React, Next.js, and Node.js.
 
-**4 years of development experience · 10+ custom Webflow websites delivered · Open to freelance projects and agency partnerships**
+**5+ years of development experience · 10+ custom Webflow websites delivered · Open to freelance projects and agency partnerships**
 
 [View my portfolio](https://lavkushmaurya.in) · [Connect on LinkedIn](https://www.linkedin.com/in/lavkushmaurya04/) · [Discuss a project](mailto:lavkushmaurya147@gmail.com)
 
